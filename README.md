@@ -8,6 +8,8 @@ Event-driven multi-asset portfolio backtester and anti-overfitting validation li
 
 Most naive vectorized backtests ignore integer lot rounding, post-fee margin constraints, spread/impact slippage, and lookahead leakage. QuantBench enforces bar-by-bar execution with strict lag queues, post-cost margin caps, exact cash-flow accounting (`residual < 1e-9`), rolling walk-forward validation, 2D sensitivity grids, and zero-dependency SVG/HTML tearsheets.
 
+![QuantBench Institutional HTML Tearsheet](docs/screenshots/tearsheet.png)
+
 ## Architecture
 
 ```text
@@ -28,7 +30,7 @@ Outputs & Anti-Overfitting Diagnostics
    - BacktestResult: daily equity/drawdown/margin curves, TradeRecords, residual check
    - metrics.py:     CAGR, Sharpe, Sortino, Calmar, MaxDD/duration, Ulcer, VaR/CVaR 95%
    - validation.py:  rolling walk-forward IS/OOS splits + 2D parameter sensitivity matrix
-   - report.py:      self-contained dark-mode HTML tearsheet with inline SVG charts
+   - report.py:      self-contained Swiss-precision HTML tearsheet with inline SVG charts
 ```
 
 ### Exact Accounting Identity
