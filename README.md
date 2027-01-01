@@ -30,7 +30,7 @@ Outputs & Anti-Overfitting Diagnostics
    - BacktestResult: daily equity/drawdown/margin curves, TradeRecords, residual check
    - metrics.py:     CAGR, Sharpe, Sortino, Calmar, MaxDD/duration, Ulcer, VaR/CVaR 95%
    - validation.py:  rolling walk-forward IS/OOS splits + 2D parameter sensitivity matrix
-   - report.py:      self-contained Swiss-precision HTML tearsheet with inline SVG charts
+   - report.py:      self-contained Alpine Ivory & Pine-Teal HTML tearsheet with inline SVG charts
 ```
 
 ### Exact Accounting Identity
